@@ -1,18 +1,14 @@
 <!DOCTYPE html>
 <html lang="es">
-  <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-WT9LTCF3');</script>
-<!-- End Google Tag Manager -->
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>FALAK — Drop Exclusivo</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+<!-- ICONOS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 <style>
 :root {
@@ -21,10 +17,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --gray: #777;
   --light: #F5F5F5;
   --white: #FFF;
-  --accent: #8A2BE2; /* podés cambiar a bordó si querés */
+  --accent: #8A2BE2;
 }
 
 * {margin:0;padding:0;box-sizing:border-box;}
+
 body {
   font-family:'Jost',sans-serif;
   background:var(--light);
@@ -38,24 +35,41 @@ nav {
   padding:1.2rem 3rem;
   display:flex;
   justify-content:space-between;
+  align-items:center;
   z-index:100;
 }
+
 .nav-logo {
   font-family:'Cormorant Garamond';
   font-size:1.6rem;
   color:var(--white);
   text-decoration:none;
 }
+
 .nav-links {
   display:flex;
+  align-items:center;
   gap:2rem;
   list-style:none;
 }
+
 .nav-links a {
   color:rgba(255,255,255,0.8);
   text-decoration:none;
   font-size:.75rem;
   letter-spacing:.15em;
+}
+
+/* INSTAGRAM */
+.instagram-icon {
+  color: white;
+  font-size: 1.2rem;
+  transition: .3s;
+}
+
+.instagram-icon:hover {
+  color: var(--accent);
+  transform: scale(1.15);
 }
 
 /* HERO */
@@ -66,29 +80,35 @@ nav {
   justify-content:center;
   position:relative;
 }
+
 .hero-bg {
   position:absolute;
   inset:0;
   background:url('https://images.unsplash.com/photo-1520975922284-9e0f0c3b2d1f?q=80&w=1800') center/cover;
 }
+
 .hero-overlay {
   position:absolute;
   inset:0;
   background:rgba(0,0,0,0.6);
 }
+
 .hero-content {
   position:relative;
   text-align:center;
   color:white;
 }
+
 .hero-title {
   font-family:'Cormorant Garamond';
   font-size:clamp(4rem,10vw,7rem);
 }
+
 .hero-sub {
   margin-top:1rem;
   color:rgba(255,255,255,0.7);
 }
+
 .hero-cta {
   margin-top:2rem;
   display:inline-block;
@@ -122,6 +142,7 @@ section {padding:6rem 3rem;}
   overflow:hidden;
   transition:.3s;
 }
+
 .card:hover {transform:translateY(-5px);}
 
 .card img {
@@ -129,13 +150,16 @@ section {padding:6rem 3rem;}
   height:300px;
   object-fit:cover;
 }
+
 .card-body {
   padding:1rem;
 }
+
 .card-name {
   font-family:'Cormorant Garamond';
   font-size:1.3rem;
 }
+
 .card-price {
   margin-top:.5rem;
   font-weight:600;
@@ -147,6 +171,7 @@ section {padding:6rem 3rem;}
   background:var(--black);
   color:white;
 }
+
 .cta a {
   margin-top:1.5rem;
   display:inline-block;
@@ -167,18 +192,21 @@ footer {
 }
 </style>
 </head>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WT9LTCF3"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+
 <body>
 
 <nav>
   <a class="nav-logo" href="#">FALAK</a>
+
   <ul class="nav-links">
     <li><a href="#">SHOP</a></li>
     <li><a href="#">DROP</a></li>
     <li><a href="#">CONTACTO</a></li>
+    <li>
+      <a href="https://instagram.com/TUUSUARIO" target="_blank">
+        <i class="fab fa-instagram instagram-icon"></i>
+      </a>
+    </li>
   </ul>
 </nav>
 
